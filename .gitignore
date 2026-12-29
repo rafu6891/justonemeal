@@ -15,3 +15,7 @@ __pycache__/
 # Django
 staticfiles/
 media/
+
+# Copias de seguridad de migración
+*_backup.json
+recetas_sin_categorias.json
