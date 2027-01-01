@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import { API_URL } from "../config";
 import { useTheme } from "../context/ThemeContext";
+import { useMealPlan } from "../context/MealPlanContext";
 import {
   getDifficultyLabel,
   getDifficultyColor,
@@ -11,11 +12,16 @@ import { formatQuantity } from "../utils/formatQuantity";
 export default function RecipePage() {
   const { id } = useParams();
   const { theme } = useTheme();
+  const { addRecipe, recipes: mealPlan } = useMealPlan();
 
   const [recipe, setRecipe] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(false);
   const [shareMessage, setShareMessage] = useState("");
+
+  const isInPlan = recipe
+    ? mealPlan.some((r) => r.id === recipe.id)
+    : false;
 
   useEffect(() => {
     setLoading(true);
@@ -166,6 +172,22 @@ export default function RecipePage() {
                   marginBottom: "25px",
                 }}
               >
+                <button
+                  type="button"
+                  onClick={() => addRecipe(recipe)}
+                  disabled={isInPlan}
+                  style={{
+                    ...buttonStyle,
+                    background: isInPlan ? "#777" : theme.primary,
+                    color: "white",
+                    border: "none",
+                    cursor: isInPlan ? "default" : "pointer",
+                    opacity: isInPlan ? 0.8 : 1,
+                  }}
+                >
+                  {isInPlan ? "✔ En el plan" : "➕ Añadir al plan"}
+                </button>
+
                 <button
                   type="button"
                   onClick={copyRecipeLink}
