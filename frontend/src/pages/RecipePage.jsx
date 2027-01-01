@@ -178,7 +178,7 @@ export default function RecipePage() {
                   disabled={isInPlan}
                   style={{
                     ...buttonStyle,
-                    background: isInPlan ? "#777" : theme.primary,
+                    background: isInPlan ? "#6B9B72" : "#D6A36A",
                     color: "white",
                     border: "none",
                     cursor: isInPlan ? "default" : "pointer",
