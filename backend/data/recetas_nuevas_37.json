@@ -1,0 +1,1230 @@
+[
+  {
+    "title": "Avena cremosa con manzana",
+    "description": "Avena cremosa con manzana, una receta individual sencilla y práctica.",
+    "time_minutes": 12,
+    "difficulty": "easy",
+    "calories": 340,
+    "categories": [
+      "Desayuno"
+    ],
+    "image": "avena-manzana.jpg",
+    "instructions": "Cuece la avena con la leche 5-7 minutos. Añade la manzana en dados y la canela; cocina 2 minutos más.",
+    "ingredients": [
+      {
+        "name": "Copos de avena",
+        "quantity": 45,
+        "unit": "g"
+      },
+      {
+        "name": "Leche",
+        "quantity": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "Manzana",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Canela",
+        "quantity": 1,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Yogur con plátano y nueces",
+    "description": "Yogur con plátano y nueces, una receta individual sencilla y práctica.",
+    "time_minutes": 5,
+    "difficulty": "easy",
+    "calories": 310,
+    "categories": [
+      "Desayuno"
+    ],
+    "image": "yogur-platano-nueces.jpg",
+    "instructions": "Pon el yogur en un bol, añade el plátano en rodajas y las nueces troceadas.",
+    "ingredients": [
+      {
+        "name": "Yogur natural",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Platano",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Nueces",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Tostada de queso fresco y miel",
+    "description": "Tostada de queso fresco y miel, una receta individual sencilla y práctica.",
+    "time_minutes": 7,
+    "difficulty": "easy",
+    "calories": 260,
+    "categories": [
+      "Desayuno"
+    ],
+    "image": "tostada-queso-miel.jpg",
+    "instructions": "Tuesta el pan, coloca encima el queso fresco en láminas y termina con la miel.",
+    "ingredients": [
+      {
+        "name": "Pan",
+        "quantity": 2,
+        "unit": "slice"
+      },
+      {
+        "name": "Queso fresco",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Miel",
+        "quantity": 10,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Revuelto de champiñones",
+    "description": "Revuelto de champiñones, una receta individual sencilla y práctica.",
+    "time_minutes": 15,
+    "difficulty": "easy",
+    "calories": 290,
+    "categories": [
+      "Desayuno"
+    ],
+    "image": "revuelto-champinones.jpg",
+    "instructions": "Saltea los champiñones laminados con aceite. Añade los huevos batidos y remueve a fuego suave hasta que cuajen.",
+    "ingredients": [
+      {
+        "name": "Huevo",
+        "quantity": 2,
+        "unit": "unit"
+      },
+      {
+        "name": "Champiñones",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "sal",
+        "quantity": 1,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Tortitas de avena y plátano",
+    "description": "Tortitas de avena y plátano, una receta individual sencilla y práctica.",
+    "time_minutes": 15,
+    "difficulty": "easy",
+    "calories": 360,
+    "categories": [
+      "Desayuno"
+    ],
+    "image": "tortitas-avena-platano.jpg",
+    "instructions": "Tritura plátano, huevo, avena y leche. Cocina pequeñas porciones en sartén antiadherente 2 minutos por lado.",
+    "ingredients": [
+      {
+        "name": "Platano",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Huevo",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Copos de avena",
+        "quantity": 40,
+        "unit": "g"
+      },
+      {
+        "name": "Leche",
+        "quantity": 30,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "title": "Pasta con tomate y atún",
+    "description": "Pasta con tomate y atún, una receta individual sencilla y práctica.",
+    "time_minutes": 20,
+    "difficulty": "easy",
+    "calories": 520,
+    "categories": [
+      "Comida"
+    ],
+    "image": "pasta-tomate-atun.jpg",
+    "instructions": "Cuece la pasta. Cocina el tomate con aceite 8 minutos, añade el atún escurrido y mezcla con la pasta.",
+    "ingredients": [
+      {
+        "name": "Pasta",
+        "quantity": 85,
+        "unit": "g"
+      },
+      {
+        "name": "Tomate triturado",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Atún al natural",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 1,
+        "unit": "tbsp"
+      }
+    ]
+  },
+  {
+    "title": "Garbanzos salteados con espinacas",
+    "description": "Garbanzos salteados con espinacas, una receta individual sencilla y práctica.",
+    "time_minutes": 18,
+    "difficulty": "easy",
+    "calories": 430,
+    "categories": [
+      "Comida"
+    ],
+    "image": "garbanzos-espinacas.jpg",
+    "instructions": "Dora el ajo, añade las espinacas y cocina hasta que reduzcan. Incorpora garbanzos y pimentón; saltea 5 minutos.",
+    "ingredients": [
+      {
+        "name": "Garbanzos cocidos",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Espinacas",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Ajo",
+        "quantity": 1,
+        "unit": "clove"
+      },
+      {
+        "name": "Pimentón dulce",
+        "quantity": 1,
+        "unit": "g"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 1,
+        "unit": "tbsp"
+      }
+    ]
+  },
+  {
+    "title": "Arroz con verduras",
+    "description": "Arroz con verduras, una receta individual sencilla y práctica.",
+    "time_minutes": 30,
+    "difficulty": "medium",
+    "calories": 440,
+    "categories": [
+      "Comida"
+    ],
+    "image": "arroz-verduras.jpg",
+    "instructions": "Sofríe cebolla y verduras. Añade arroz y caldo caliente; cuece hasta que el arroz esté tierno.",
+    "ingredients": [
+      {
+        "name": "Arroz",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Calabacín",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Zanahoria",
+        "quantity": 50,
+        "unit": "g"
+      },
+      {
+        "name": "Cebolla",
+        "quantity": 0.25,
+        "unit": "piece"
+      },
+      {
+        "name": "Caldo de pollo",
+        "quantity": 220,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "title": "Albóndigas de pavo con tomate",
+    "description": "Albóndigas de pavo con tomate, una receta individual sencilla y práctica.",
+    "time_minutes": 35,
+    "difficulty": "medium",
+    "calories": 460,
+    "categories": [
+      "Comida"
+    ],
+    "image": "albondigas-pavo.jpg",
+    "instructions": "Mezcla pavo con huevo y ajo, forma albóndigas y dóralas. Añade tomate y cocina tapado 15-18 minutos.",
+    "ingredients": [
+      {
+        "name": "Pavo picado",
+        "quantity": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Huevo",
+        "quantity": 0.5,
+        "unit": "unit"
+      },
+      {
+        "name": "Tomate triturado",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Ajo",
+        "quantity": 1,
+        "unit": "clove"
+      }
+    ]
+  },
+  {
+    "title": "Merluza al horno con patata",
+    "description": "Merluza al horno con patata, una receta individual sencilla y práctica.",
+    "time_minutes": 35,
+    "difficulty": "medium",
+    "calories": 390,
+    "categories": [
+      "Comida"
+    ],
+    "image": "merluza-horno-patata.jpg",
+    "instructions": "Hornea patata y cebolla en láminas a 190 °C durante 20 minutos. Añade merluza y limón; hornea 10-12 minutos.",
+    "ingredients": [
+      {
+        "name": "Merluza",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Patata",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Cebolla",
+        "quantity": 0.25,
+        "unit": "piece"
+      },
+      {
+        "name": "Limón",
+        "quantity": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 1,
+        "unit": "tbsp"
+      }
+    ]
+  },
+  {
+    "title": "Pollo al limón con arroz",
+    "description": "Pollo al limón con arroz, una receta individual sencilla y práctica.",
+    "time_minutes": 30,
+    "difficulty": "medium",
+    "calories": 510,
+    "categories": [
+      "Comida"
+    ],
+    "image": "pollo-limon-arroz.jpg",
+    "instructions": "Cuece el arroz. Dora el pollo en tiras, añade ajo y limón y cocina hasta que esté hecho. Sirve con el arroz.",
+    "ingredients": [
+      {
+        "name": "Pollo",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Arroz",
+        "quantity": 65,
+        "unit": "g"
+      },
+      {
+        "name": "Ajo",
+        "quantity": 1,
+        "unit": "clove"
+      },
+      {
+        "name": "Limón",
+        "quantity": 25,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Patatas guisadas con chorizo",
+    "description": "Patatas guisadas con chorizo, una receta individual sencilla y práctica.",
+    "time_minutes": 40,
+    "difficulty": "medium",
+    "calories": 520,
+    "categories": [
+      "Comida"
+    ],
+    "image": "patatas-chorizo.jpg",
+    "instructions": "Sofríe cebolla y chorizo. Añade patata chascada y pimentón, cubre con agua y cuece 25 minutos.",
+    "ingredients": [
+      {
+        "name": "Patata",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "name": "Chorizo",
+        "quantity": 45,
+        "unit": "g"
+      },
+      {
+        "name": "Cebolla",
+        "quantity": 0.25,
+        "unit": "piece"
+      },
+      {
+        "name": "Pimentón dulce",
+        "quantity": 2,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Ensalada templada de quinoa",
+    "description": "Ensalada templada de quinoa, una receta individual sencilla y práctica.",
+    "time_minutes": 25,
+    "difficulty": "easy",
+    "calories": 420,
+    "categories": [
+      "Comida"
+    ],
+    "image": "ensalada-quinoa.jpg",
+    "instructions": "Cuece la quinoa. Saltea calabacín y pimiento, mezcla y aliña con limón, aceite y sal.",
+    "ingredients": [
+      {
+        "name": "Quinoa",
+        "quantity": 70,
+        "unit": "g"
+      },
+      {
+        "name": "Calabacín",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Pimiento rojo",
+        "quantity": 50,
+        "unit": "g"
+      },
+      {
+        "name": "Limón",
+        "quantity": 20,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Lomo de cerdo con champiñones",
+    "description": "Lomo de cerdo con champiñones, una receta individual sencilla y práctica.",
+    "time_minutes": 20,
+    "difficulty": "easy",
+    "calories": 410,
+    "categories": [
+      "Comida"
+    ],
+    "image": "lomo-champinones.jpg",
+    "instructions": "Dora el lomo y reserva. Saltea ajo y champiñones; devuelve el lomo y cocina hasta que esté hecho.",
+    "ingredients": [
+      {
+        "name": "Lomo de cerdo",
+        "quantity": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Champiñones",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "name": "Ajo",
+        "quantity": 1,
+        "unit": "clove"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 1,
+        "unit": "tbsp"
+      }
+    ]
+  },
+  {
+    "title": "Pisto rápido con huevo",
+    "description": "Pisto rápido con huevo, una receta individual sencilla y práctica.",
+    "time_minutes": 30,
+    "difficulty": "medium",
+    "calories": 360,
+    "categories": [
+      "Comida"
+    ],
+    "image": "pisto-huevo.jpg",
+    "instructions": "Sofríe las verduras, añade tomate y cocina 12 minutos. Casca el huevo encima, tapa y cuaja.",
+    "ingredients": [
+      {
+        "name": "Huevo",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Calabacín",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Pimiento rojo",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Tomate triturado",
+        "quantity": 150,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Salmón al horno con limón",
+    "description": "Salmón al horno con limón, una receta individual sencilla y práctica.",
+    "time_minutes": 20,
+    "difficulty": "easy",
+    "calories": 470,
+    "categories": [
+      "Comida"
+    ],
+    "image": "salmon-limon.jpg",
+    "instructions": "Coloca el salmón en una fuente, aliña y hornea a 190 °C durante 12-15 minutos.",
+    "ingredients": [
+      {
+        "name": "Salmón",
+        "quantity": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Limón",
+        "quantity": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Perejil",
+        "quantity": 2,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Crema de calabacín",
+    "description": "Crema de calabacín, una receta individual sencilla y práctica.",
+    "time_minutes": 30,
+    "difficulty": "medium",
+    "calories": 250,
+    "categories": [
+      "Cena"
+    ],
+    "image": "crema-calabacin.jpg",
+    "instructions": "Cuece calabacín, patata y cebolla 20 minutos. Escurre parcialmente, tritura con aceite y ajusta la textura.",
+    "ingredients": [
+      {
+        "name": "Calabacín",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "name": "Patata",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Cebolla",
+        "quantity": 0.25,
+        "unit": "piece"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 1,
+        "unit": "tbsp"
+      }
+    ]
+  },
+  {
+    "title": "Ensalada de garbanzos y atún",
+    "description": "Ensalada de garbanzos y atún, una receta individual sencilla y práctica.",
+    "time_minutes": 15,
+    "difficulty": "easy",
+    "calories": 460,
+    "categories": [
+      "Cena"
+    ],
+    "image": "ensalada-garbanzos-atun.jpg",
+    "instructions": "Cuece el huevo. Mezcla garbanzos, atún, tomate y huevo; aliña con aceite, vinagre y sal.",
+    "ingredients": [
+      {
+        "name": "Garbanzos cocidos",
+        "quantity": 140,
+        "unit": "g"
+      },
+      {
+        "name": "Atún al natural",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Huevo",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Tomate natural",
+        "quantity": 100,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Quesadilla de pollo y queso",
+    "description": "Quesadilla de pollo y queso, una receta individual sencilla y práctica.",
+    "time_minutes": 20,
+    "difficulty": "easy",
+    "calories": 490,
+    "categories": [
+      "Cena"
+    ],
+    "image": "quesadilla-pollo.jpg",
+    "instructions": "Cocina el pollo en tiras. Rellena la tortilla con pollo y queso, dóblala y tuesta por ambos lados.",
+    "ingredients": [
+      {
+        "name": "Pollo",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Tortilla de trigo",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Queso mozzarella",
+        "quantity": 40,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Berenjena rellena de carne",
+    "description": "Berenjena rellena de carne, una receta individual sencilla y práctica.",
+    "time_minutes": 45,
+    "difficulty": "medium",
+    "calories": 430,
+    "categories": [
+      "Cena"
+    ],
+    "image": "berenjena-rellena.jpg",
+    "instructions": "Asa la berenjena partida 20 minutos. Mezcla su pulpa con carne dorada y tomate, rellena y gratina con queso.",
+    "ingredients": [
+      {
+        "name": "Berenjena",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Carne picada de ternera",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "name": "Tomate triturado",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Queso rallado",
+        "quantity": 25,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Tortilla de espinacas",
+    "description": "Tortilla de espinacas, una receta individual sencilla y práctica.",
+    "time_minutes": 15,
+    "difficulty": "easy",
+    "calories": 300,
+    "categories": [
+      "Cena"
+    ],
+    "image": "tortilla-espinacas.jpg",
+    "instructions": "Saltea las espinacas, mezcla con los huevos batidos y cuaja la tortilla por ambos lados.",
+    "ingredients": [
+      {
+        "name": "Huevo",
+        "quantity": 2,
+        "unit": "unit"
+      },
+      {
+        "name": "Espinacas",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 0.5,
+        "unit": "tbsp"
+      }
+    ]
+  },
+  {
+    "title": "Bacalao con tomate",
+    "description": "Bacalao con tomate, una receta individual sencilla y práctica.",
+    "time_minutes": 25,
+    "difficulty": "easy",
+    "calories": 360,
+    "categories": [
+      "Cena"
+    ],
+    "image": "bacalao-tomate.jpg",
+    "instructions": "Sofríe el ajo, añade tomate y cocina 10 minutos. Incorpora el bacalao y cocina suavemente 6-8 minutos.",
+    "ingredients": [
+      {
+        "name": "Bacalao",
+        "quantity": 170,
+        "unit": "g"
+      },
+      {
+        "name": "Tomate triturado",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Ajo",
+        "quantity": 1,
+        "unit": "clove"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 1,
+        "unit": "tbsp"
+      }
+    ]
+  },
+  {
+    "title": "Wrap de pavo y verduras",
+    "description": "Wrap de pavo y verduras, una receta individual sencilla y práctica.",
+    "time_minutes": 12,
+    "difficulty": "easy",
+    "calories": 390,
+    "categories": [
+      "Cena"
+    ],
+    "image": "wrap-pavo-verduras.jpg",
+    "instructions": "Cocina el pavo a la plancha y córtalo. Rellena la tortilla con pavo, lechuga y tomate.",
+    "ingredients": [
+      {
+        "name": "Pavo",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Tortilla de trigo",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Lechuga",
+        "quantity": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Tomate natural",
+        "quantity": 60,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Crema de zanahoria y naranja",
+    "description": "Crema de zanahoria y naranja, una receta individual sencilla y práctica.",
+    "time_minutes": 30,
+    "difficulty": "medium",
+    "calories": 220,
+    "categories": [
+      "Cena"
+    ],
+    "image": "crema-zanahoria-naranja.jpg",
+    "instructions": "Cuece zanahoria, patata y cebolla 20 minutos. Añade zumo de naranja, tritura y sazona.",
+    "ingredients": [
+      {
+        "name": "Zanahoria",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Patata",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Naranja",
+        "quantity": 0.5,
+        "unit": "unit"
+      },
+      {
+        "name": "Cebolla",
+        "quantity": 0.25,
+        "unit": "piece"
+      }
+    ]
+  },
+  {
+    "title": "Pizza rápida de tortilla de trigo",
+    "description": "Pizza rápida de tortilla de trigo, una receta individual sencilla y práctica.",
+    "time_minutes": 15,
+    "difficulty": "easy",
+    "calories": 410,
+    "categories": [
+      "Cena"
+    ],
+    "image": "pizza-tortilla.jpg",
+    "instructions": "Cubre la tortilla con tomate, mozzarella y champiñones. Hornea a 200 °C durante 7-9 minutos.",
+    "ingredients": [
+      {
+        "name": "Tortilla de trigo",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Tomate triturado",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Queso mozzarella",
+        "quantity": 50,
+        "unit": "g"
+      },
+      {
+        "name": "Champiñones",
+        "quantity": 50,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Brócoli salteado con huevo",
+    "description": "Brócoli salteado con huevo, una receta individual sencilla y práctica.",
+    "time_minutes": 20,
+    "difficulty": "easy",
+    "calories": 290,
+    "categories": [
+      "Cena"
+    ],
+    "image": "brocoli-huevo.jpg",
+    "instructions": "Cuece el brócoli 5 minutos. Saltea ajo y brócoli; sirve con un huevo a la plancha.",
+    "ingredients": [
+      {
+        "name": "Brócoli",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Huevo",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Ajo",
+        "quantity": 1,
+        "unit": "clove"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 1,
+        "unit": "tbsp"
+      }
+    ]
+  },
+  {
+    "title": "Hummus casero",
+    "description": "Hummus casero, una receta individual sencilla y práctica.",
+    "time_minutes": 10,
+    "difficulty": "easy",
+    "calories": 280,
+    "categories": [
+      "Snack"
+    ],
+    "image": "hummus-casero.jpg",
+    "instructions": "Tritura garbanzos con tahini, limón, ajo y un poco de agua hasta obtener una crema fina.",
+    "ingredients": [
+      {
+        "name": "Garbanzos cocidos",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "name": "Tahini",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "name": "Limón",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "name": "Ajo",
+        "quantity": 0.5,
+        "unit": "clove"
+      }
+    ]
+  },
+  {
+    "title": "Tostada de hummus y pepino",
+    "description": "Tostada de hummus y pepino, una receta individual sencilla y práctica.",
+    "time_minutes": 7,
+    "difficulty": "easy",
+    "calories": 250,
+    "categories": [
+      "Snack"
+    ],
+    "image": "tostada-hummus.jpg",
+    "instructions": "Tuesta el pan, úntalo con hummus y coloca encima el pepino en láminas.",
+    "ingredients": [
+      {
+        "name": "Pan",
+        "quantity": 1,
+        "unit": "slice"
+      },
+      {
+        "name": "Hummus",
+        "quantity": 45,
+        "unit": "g"
+      },
+      {
+        "name": "Pepino",
+        "quantity": 50,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Manzana asada con canela",
+    "description": "Manzana asada con canela, una receta individual sencilla y práctica.",
+    "time_minutes": 25,
+    "difficulty": "easy",
+    "calories": 150,
+    "categories": [
+      "Snack"
+    ],
+    "image": "manzana-asada.jpg",
+    "instructions": "Retira el corazón de la manzana, añade canela y miel y hornea a 180 °C durante 20-25 minutos.",
+    "ingredients": [
+      {
+        "name": "Manzana",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Canela",
+        "quantity": 1,
+        "unit": "g"
+      },
+      {
+        "name": "Miel",
+        "quantity": 8,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Palomitas caseras",
+    "description": "Palomitas caseras, una receta individual sencilla y práctica.",
+    "time_minutes": 8,
+    "difficulty": "easy",
+    "calories": 160,
+    "categories": [
+      "Snack"
+    ],
+    "image": "palomitas-caseras.jpg",
+    "instructions": "Calienta aceite en una cazuela, añade el maíz y tapa. Retira cuando dejen de explotar y sala.",
+    "ingredients": [
+      {
+        "name": "Maíz para palomitas",
+        "quantity": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 0.5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "sal",
+        "quantity": 0.5,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Natillas caseras de vainilla",
+    "description": "Natillas caseras de vainilla, una receta individual sencilla y práctica.",
+    "time_minutes": 20,
+    "difficulty": "easy",
+    "calories": 260,
+    "categories": [
+      "Postre"
+    ],
+    "image": "natillas-vainilla.jpg",
+    "instructions": "Calienta la leche. Mezcla yema, azúcar y maicena; incorpora la leche poco a poco y cocina removiendo hasta espesar.",
+    "ingredients": [
+      {
+        "name": "Leche",
+        "quantity": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "Yema de huevo",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Azúcar",
+        "quantity": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Maicena",
+        "quantity": 8,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Mousse rápida de chocolate",
+    "description": "Mousse rápida de chocolate, una receta individual sencilla y práctica.",
+    "time_minutes": 20,
+    "difficulty": "easy",
+    "calories": 330,
+    "categories": [
+      "Postre"
+    ],
+    "image": "mousse-chocolate.jpg",
+    "instructions": "Derrite el chocolate y deja templar. Monta la clara a punto de nieve e intégrala con movimientos envolventes. Refrigera 2 horas.",
+    "ingredients": [
+      {
+        "name": "Chocolate negro",
+        "quantity": 45,
+        "unit": "g"
+      },
+      {
+        "name": "Huevo",
+        "quantity": 1,
+        "unit": "unit"
+      }
+    ]
+  },
+  {
+    "title": "Peras al vino tinto",
+    "description": "Peras al vino tinto, una receta individual sencilla y práctica.",
+    "time_minutes": 35,
+    "difficulty": "medium",
+    "calories": 240,
+    "categories": [
+      "Postre"
+    ],
+    "image": "peras-vino.jpg",
+    "instructions": "Cuece la pera pelada en vino con azúcar y canela a fuego suave 25-30 minutos. Reduce el líquido y sirve.",
+    "ingredients": [
+      {
+        "name": "Pera",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Vino tinto",
+        "quantity": 180,
+        "unit": "ml"
+      },
+      {
+        "name": "Azúcar",
+        "quantity": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Canela",
+        "quantity": 1,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Boniato asado con yogur",
+    "description": "Boniato asado con yogur, una receta individual sencilla y práctica.",
+    "time_minutes": 35,
+    "difficulty": "medium",
+    "calories": 280,
+    "categories": [
+      "Cena"
+    ],
+    "image": "boniato-yogur.jpg",
+    "instructions": "Corta el boniato en gajos, aliña y hornea a 200 °C durante 25-30 minutos. Acompaña con yogur.",
+    "ingredients": [
+      {
+        "name": "Boniato",
+        "quantity": 220,
+        "unit": "g"
+      },
+      {
+        "name": "Yogur natural",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Pimentón dulce",
+        "quantity": 1,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Tarta de queso en vasito",
+    "description": "Tarta de queso en vasito, una receta individual sencilla y práctica.",
+    "time_minutes": 15,
+    "difficulty": "easy",
+    "calories": 390,
+    "categories": [
+      "Postre"
+    ],
+    "image": "tarta-queso-vasito.jpg",
+    "instructions": "Tritura galletas con mantequilla y forma la base. Mezcla queso crema, yogur y azúcar; cubre y refrigera 2 horas.",
+    "ingredients": [
+      {
+        "name": "Galletas tipo digestive",
+        "quantity": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Mantequilla",
+        "quantity": 12,
+        "unit": "g"
+      },
+      {
+        "name": "Queso crema",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Yogur natural",
+        "quantity": 50,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Bizcocho de yogur en taza",
+    "description": "Bizcocho de yogur en taza, una receta individual sencilla y práctica.",
+    "time_minutes": 7,
+    "difficulty": "easy",
+    "calories": 340,
+    "categories": [
+      "Postre"
+    ],
+    "image": "bizcocho-yogur-taza.jpg",
+    "instructions": "Bate huevo, yogur y azúcar. Incorpora harina y levadura y cocina en microondas 90-120 segundos.",
+    "ingredients": [
+      {
+        "name": "Huevo",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Yogur natural",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Harina",
+        "quantity": 45,
+        "unit": "g"
+      },
+      {
+        "name": "Azúcar",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Ensalada de lentejas con verduras",
+    "description": "Ensalada de lentejas con verduras, una receta individual sencilla y práctica.",
+    "time_minutes": 12,
+    "difficulty": "easy",
+    "calories": 390,
+    "categories": [
+      "Comida"
+    ],
+    "image": "ensalada-lentejas.jpg",
+    "instructions": "Mezcla lentejas escurridas con tomate, pepino y cebolla. Aliña con aceite, vinagre, sal y pimienta.",
+    "ingredients": [
+      {
+        "name": "Lentejas cocidas",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Tomate natural",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Pepino",
+        "quantity": 50,
+        "unit": "g"
+      },
+      {
+        "name": "Cebolla",
+        "quantity": 0.1,
+        "unit": "piece"
+      }
+    ]
+  }
+]

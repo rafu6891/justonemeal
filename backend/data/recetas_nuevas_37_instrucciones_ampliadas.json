@@ -1,0 +1,1230 @@
+[
+  {
+    "title": "Avena cremosa con manzana",
+    "description": "Avena cremosa con manzana, una receta individual sencilla y práctica.",
+    "time_minutes": 12,
+    "difficulty": "easy",
+    "calories": 340,
+    "categories": [
+      "Desayuno"
+    ],
+    "image": "avena-manzana.jpg",
+    "instructions": "1. Pon los copos de avena y la leche en un cazo pequeño y remueve.\n2. Calienta a fuego medio hasta que empiece a hervir suavemente. Baja el fuego y cocina entre 5 y 7 minutos, removiendo con frecuencia para evitar que se pegue.\n3. Lava la manzana, retira el corazón y córtala en dados pequeños. Puedes dejar la piel si está bien limpia.\n4. Incorpora la manzana y la canela. Cocina otros 2 o 3 minutos, hasta que la fruta empiece a ablandarse.\n5. Retira del fuego y deja reposar un minuto para que la avena espese. Sirve caliente.",
+    "ingredients": [
+      {
+        "name": "Copos de avena",
+        "quantity": 45,
+        "unit": "g"
+      },
+      {
+        "name": "Leche",
+        "quantity": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "Manzana",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Canela",
+        "quantity": 1,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Yogur con plátano y nueces",
+    "description": "Yogur con plátano y nueces, una receta individual sencilla y práctica.",
+    "time_minutes": 5,
+    "difficulty": "easy",
+    "calories": 310,
+    "categories": [
+      "Desayuno"
+    ],
+    "image": "yogur-platano-nueces.jpg",
+    "instructions": "1. Vierte el yogur natural en un bol y remuévelo para conseguir una textura cremosa.\n2. Pela el plátano y córtalo en rodajas de aproximadamente medio centímetro.\n3. Reparte las rodajas de plátano sobre el yogur.\n4. Trocea ligeramente las nueces para que queden en piezas pequeñas y distribúyelas por encima.\n5. Sirve inmediatamente para que las nueces mantengan su textura crujiente.",
+    "ingredients": [
+      {
+        "name": "Yogur natural",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Platano",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Nueces",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Tostada de queso fresco y miel",
+    "description": "Tostada de queso fresco y miel, una receta individual sencilla y práctica.",
+    "time_minutes": 7,
+    "difficulty": "easy",
+    "calories": 260,
+    "categories": [
+      "Desayuno"
+    ],
+    "image": "tostada-queso-miel.jpg",
+    "instructions": "1. Tuesta las rebanadas de pan en una tostadora o en una sartén seca a fuego medio, hasta que estén doradas por fuera.\n2. Corta el queso fresco en láminas de grosor uniforme.\n3. Reparte el queso sobre las tostadas todavía templadas.\n4. Añade la miel por encima en un hilo fino, procurando distribuirla por toda la superficie.\n5. Sirve recién hecha para disfrutar del contraste entre el pan crujiente y el queso fresco.",
+    "ingredients": [
+      {
+        "name": "Pan",
+        "quantity": 2,
+        "unit": "slice"
+      },
+      {
+        "name": "Queso fresco",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Miel",
+        "quantity": 10,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Revuelto de champiñones",
+    "description": "Revuelto de champiñones, una receta individual sencilla y práctica.",
+    "time_minutes": 15,
+    "difficulty": "easy",
+    "calories": 290,
+    "categories": [
+      "Desayuno"
+    ],
+    "image": "revuelto-champinones.jpg",
+    "instructions": "1. Limpia los champiñones con un paño húmedo o papel de cocina y córtalos en láminas.\n2. Casca los huevos en un bol, añade la sal y bátelos ligeramente con un tenedor.\n3. Calienta el aceite en una sartén a fuego medio. Incorpora los champiñones y saltéalos entre 5 y 7 minutos, hasta que pierdan el agua y comiencen a dorarse.\n4. Baja el fuego y vierte los huevos batidos sobre los champiñones.\n5. Remueve despacio con una espátula durante 1 o 2 minutos, retirando la sartén del fuego cuando el huevo esté cremoso y completamente cuajado a tu gusto.\n6. Sirve inmediatamente para evitar que el revuelto se reseque.",
+    "ingredients": [
+      {
+        "name": "Huevo",
+        "quantity": 2,
+        "unit": "unit"
+      },
+      {
+        "name": "Champiñones",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "sal",
+        "quantity": 1,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Tortitas de avena y plátano",
+    "description": "Tortitas de avena y plátano, una receta individual sencilla y práctica.",
+    "time_minutes": 15,
+    "difficulty": "easy",
+    "calories": 360,
+    "categories": [
+      "Desayuno"
+    ],
+    "image": "tortitas-avena-platano.jpg",
+    "instructions": "1. Pela el plátano, trocéalo y ponlo en el vaso de la batidora junto con el huevo, los copos de avena y la leche.\n2. Tritura hasta obtener una masa homogénea. Déjala reposar 3 minutos para que la avena absorba parte del líquido.\n3. Calienta una sartén antiadherente a fuego medio-bajo. Si es necesario, engrásala ligeramente.\n4. Vierte pequeñas porciones de masa, formando tortitas de tamaño parecido. Deja espacio entre ellas.\n5. Cuando aparezcan burbujas en la superficie y los bordes se vean más firmes, dales la vuelta con una espátula.\n6. Cocina aproximadamente 1 o 2 minutos por el otro lado, hasta que estén doradas y hechas por dentro. Sirve calientes.",
+    "ingredients": [
+      {
+        "name": "Platano",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Huevo",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Copos de avena",
+        "quantity": 40,
+        "unit": "g"
+      },
+      {
+        "name": "Leche",
+        "quantity": 30,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "title": "Pasta con tomate y atún",
+    "description": "Pasta con tomate y atún, una receta individual sencilla y práctica.",
+    "time_minutes": 20,
+    "difficulty": "easy",
+    "calories": 520,
+    "categories": [
+      "Comida"
+    ],
+    "image": "pasta-tomate-atun.jpg",
+    "instructions": "1. Pon agua abundante en una olla y llévala a ebullición. Cuando hierva, añade la pasta y cuécela el tiempo indicado en el envase, hasta que esté al dente.\n2. Mientras se cuece la pasta, calienta el aceite en una sartén a fuego medio.\n3. Añade el tomate triturado y cocina entre 8 y 10 minutos, removiendo de vez en cuando, hasta que pierda parte del agua y espese.\n4. Escurre el atún y desmenúzalo ligeramente con un tenedor. Incorpóralo a la salsa y cocina 2 minutos a fuego suave.\n5. Escurre la pasta, reservando un poco de agua de cocción, y añádela a la sartén.\n6. Mezcla para que la salsa cubra la pasta. Si queda demasiado espesa, incorpora una cucharada del agua reservada y sirve.",
+    "ingredients": [
+      {
+        "name": "Pasta",
+        "quantity": 85,
+        "unit": "g"
+      },
+      {
+        "name": "Tomate triturado",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Atún al natural",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 1,
+        "unit": "tbsp"
+      }
+    ]
+  },
+  {
+    "title": "Garbanzos salteados con espinacas",
+    "description": "Garbanzos salteados con espinacas, una receta individual sencilla y práctica.",
+    "time_minutes": 18,
+    "difficulty": "easy",
+    "calories": 430,
+    "categories": [
+      "Comida"
+    ],
+    "image": "garbanzos-espinacas.jpg",
+    "instructions": "1. Escurre y enjuaga los garbanzos cocidos. Déjalos escurrir mientras preparas el resto.\n2. Pela el ajo y pícalo fino. Lava las espinacas y escúrrelas bien.\n3. Calienta el aceite en una sartén amplia a fuego medio-bajo. Añade el ajo y dóralo unos segundos, sin dejar que se queme.\n4. Incorpora las espinacas por tandas y remueve hasta que reduzcan su volumen y estén tiernas.\n5. Añade los garbanzos y el pimentón dulce. Mezcla con cuidado para repartir el pimentón sin quemarlo.\n6. Saltea todo durante 4 o 5 minutos, hasta que los garbanzos estén calientes y hayan tomado el sabor del ajo y las espinacas. Sirve caliente.",
+    "ingredients": [
+      {
+        "name": "Garbanzos cocidos",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Espinacas",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Ajo",
+        "quantity": 1,
+        "unit": "clove"
+      },
+      {
+        "name": "Pimentón dulce",
+        "quantity": 1,
+        "unit": "g"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 1,
+        "unit": "tbsp"
+      }
+    ]
+  },
+  {
+    "title": "Arroz con verduras",
+    "description": "Arroz con verduras, una receta individual sencilla y práctica.",
+    "time_minutes": 30,
+    "difficulty": "medium",
+    "calories": 440,
+    "categories": [
+      "Comida"
+    ],
+    "image": "arroz-verduras.jpg",
+    "instructions": "1. Lava y prepara las verduras. Corta el calabacín y la zanahoria en dados pequeños y pica la cebolla.\n2. Calienta un poco de aceite en una cazuela y sofríe la cebolla a fuego medio durante 3 o 4 minutos, hasta que esté transparente.\n3. Añade la zanahoria y el calabacín. Cocina otros 5 minutos, removiendo, para que empiecen a ablandarse.\n4. Incorpora el arroz y remueve durante un minuto para que se impregne del sofrito.\n5. Calienta el caldo y viértelo en la cazuela. Cuando empiece a hervir, baja a fuego medio-bajo y cocina el tiempo indicado para el arroz, normalmente entre 15 y 18 minutos.\n6. Prueba el grano y comprueba que esté tierno. Retira del fuego y deja reposar tapado 2 o 3 minutos antes de servir.",
+    "ingredients": [
+      {
+        "name": "Arroz",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Calabacín",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Zanahoria",
+        "quantity": 50,
+        "unit": "g"
+      },
+      {
+        "name": "Cebolla",
+        "quantity": 0.25,
+        "unit": "piece"
+      },
+      {
+        "name": "Caldo de pollo",
+        "quantity": 220,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "title": "Albóndigas de pavo con tomate",
+    "description": "Albóndigas de pavo con tomate, una receta individual sencilla y práctica.",
+    "time_minutes": 35,
+    "difficulty": "medium",
+    "calories": 460,
+    "categories": [
+      "Comida"
+    ],
+    "image": "albondigas-pavo.jpg",
+    "instructions": "1. Pon la carne picada de pavo en un bol. Añade el huevo y el ajo muy picado y mezcla hasta integrar.\n2. Con las manos ligeramente humedecidas, forma albóndigas pequeñas y compactas para que se cocinen de manera uniforme.\n3. Calienta una sartén con un poco de aceite y dora las albóndigas por todos sus lados. No es necesario que se hagan completamente por dentro en este paso.\n4. Retira el exceso de grasa si lo hubiera y añade el tomate triturado a la sartén.\n5. Devuelve las albóndigas a la salsa, tapa y cocina a fuego suave entre 15 y 18 minutos. Muévelas con cuidado a mitad de cocción.\n6. Comprueba que estén bien hechas en el centro y que la salsa haya espesado. Sirve calientes.",
+    "ingredients": [
+      {
+        "name": "Pavo picado",
+        "quantity": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Huevo",
+        "quantity": 0.5,
+        "unit": "unit"
+      },
+      {
+        "name": "Tomate triturado",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Ajo",
+        "quantity": 1,
+        "unit": "clove"
+      }
+    ]
+  },
+  {
+    "title": "Merluza al horno con patata",
+    "description": "Merluza al horno con patata, una receta individual sencilla y práctica.",
+    "time_minutes": 35,
+    "difficulty": "medium",
+    "calories": 390,
+    "categories": [
+      "Comida"
+    ],
+    "image": "merluza-horno-patata.jpg",
+    "instructions": "1. Precalienta el horno a 190 °C, con calor arriba y abajo.\n2. Lava y pela la patata. Córtala en rodajas finas y corta la cebolla en tiras.\n3. Coloca la patata y la cebolla en una fuente pequeña apta para horno. Añade parte del aceite y un poco de sal, y mezcla para que queden impregnadas.\n4. Hornea las verduras durante unos 20 minutos. Si se doran demasiado antes de estar tiernas, añade una cucharada de agua y cubre la fuente ligeramente.\n5. Saca la fuente y coloca la merluza sobre la cama de patata. Añade el limón y el aceite restante.\n6. Vuelve a hornear entre 10 y 12 minutos, según el grosor del pescado, hasta que la merluza esté opaca y se separe fácilmente en lascas. Sirve enseguida.",
+    "ingredients": [
+      {
+        "name": "Merluza",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Patata",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Cebolla",
+        "quantity": 0.25,
+        "unit": "piece"
+      },
+      {
+        "name": "Limón",
+        "quantity": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 1,
+        "unit": "tbsp"
+      }
+    ]
+  },
+  {
+    "title": "Pollo al limón con arroz",
+    "description": "Pollo al limón con arroz, una receta individual sencilla y práctica.",
+    "time_minutes": 30,
+    "difficulty": "medium",
+    "calories": 510,
+    "categories": [
+      "Comida"
+    ],
+    "image": "pollo-limon-arroz.jpg",
+    "instructions": "1. Enjuaga el arroz si lo deseas y ponlo en un cazo con agua. Cuécelo siguiendo las indicaciones del envase hasta que esté tierno; después escúrrelo si es necesario y resérvalo tapado.\n2. Corta el pollo en tiras o dados de tamaño parecido. Pela y pica el ajo.\n3. Calienta una sartén con un poco de aceite a fuego medio-alto. Añade el pollo y dóralo por todos los lados.\n4. Incorpora el ajo y remueve durante unos 30 segundos, procurando que no se queme.\n5. Añade el zumo de limón y, si hace falta, una cucharada de agua. Baja a fuego medio y cocina unos minutos más, hasta que el pollo esté completamente hecho y la salsa se reduzca ligeramente.\n6. Sirve el pollo con su jugo acompañado del arroz.",
+    "ingredients": [
+      {
+        "name": "Pollo",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Arroz",
+        "quantity": 65,
+        "unit": "g"
+      },
+      {
+        "name": "Ajo",
+        "quantity": 1,
+        "unit": "clove"
+      },
+      {
+        "name": "Limón",
+        "quantity": 25,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Patatas guisadas con chorizo",
+    "description": "Patatas guisadas con chorizo, una receta individual sencilla y práctica.",
+    "time_minutes": 40,
+    "difficulty": "medium",
+    "calories": 520,
+    "categories": [
+      "Comida"
+    ],
+    "image": "patatas-chorizo.jpg",
+    "instructions": "1. Pela la patata y córtala en trozos irregulares, chascándola al final de cada corte para que libere almidón y ayude a espesar el caldo.\n2. Pica la cebolla y corta el chorizo en rodajas o medias rodajas.\n3. Pon una cazuela a fuego medio y añade el chorizo. Deja que suelte parte de su grasa y se dore ligeramente.\n4. Incorpora la cebolla y sofríe durante 4 o 5 minutos, hasta que esté blanda.\n5. Añade la patata y el pimentón. Remueve unos segundos y cubre con agua caliente, sin excederte: el líquido debe quedar aproximadamente a la altura de las patatas.\n6. Lleva a ebullición, baja el fuego y cocina suavemente unos 20-25 minutos, removiendo la cazuela de vez en cuando, hasta que la patata esté tierna y el caldo algo ligado. Sirve caliente.",
+    "ingredients": [
+      {
+        "name": "Patata",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "name": "Chorizo",
+        "quantity": 45,
+        "unit": "g"
+      },
+      {
+        "name": "Cebolla",
+        "quantity": 0.25,
+        "unit": "piece"
+      },
+      {
+        "name": "Pimentón dulce",
+        "quantity": 2,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Ensalada templada de quinoa",
+    "description": "Ensalada templada de quinoa, una receta individual sencilla y práctica.",
+    "time_minutes": 25,
+    "difficulty": "easy",
+    "calories": 420,
+    "categories": [
+      "Comida"
+    ],
+    "image": "ensalada-quinoa.jpg",
+    "instructions": "1. Pon la quinoa en un colador fino y enjuágala bajo el grifo, frotando suavemente los granos.\n2. Cuécela en agua siguiendo las indicaciones del envase, normalmente entre 12 y 15 minutos, hasta que los granos se abran y estén tiernos. Escurre el exceso de agua.\n3. Lava el calabacín y el pimiento. Corta ambas verduras en dados pequeños.\n4. Calienta un poco de aceite en una sartén y saltea las verduras durante 5 o 6 minutos, hasta que estén tiernas pero mantengan algo de firmeza.\n5. Mezcla la quinoa caliente con las verduras en un bol.\n6. Añade el zumo de limón, el aceite y la sal. Remueve, prueba el aliño y sirve templada.",
+    "ingredients": [
+      {
+        "name": "Quinoa",
+        "quantity": 70,
+        "unit": "g"
+      },
+      {
+        "name": "Calabacín",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Pimiento rojo",
+        "quantity": 50,
+        "unit": "g"
+      },
+      {
+        "name": "Limón",
+        "quantity": 20,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Lomo de cerdo con champiñones",
+    "description": "Lomo de cerdo con champiñones, una receta individual sencilla y práctica.",
+    "time_minutes": 20,
+    "difficulty": "easy",
+    "calories": 410,
+    "categories": [
+      "Comida"
+    ],
+    "image": "lomo-champinones.jpg",
+    "instructions": "1. Limpia los champiñones y córtalos en láminas. Pela y pica el ajo.\n2. Seca el lomo con papel de cocina y sazónalo ligeramente por ambos lados.\n3. Calienta parte del aceite en una sartén a fuego medio-alto. Dora el lomo por ambos lados hasta que tome color y retíralo a un plato.\n4. Añade el aceite restante y el ajo a la misma sartén. Remueve unos segundos y agrega los champiñones.\n5. Saltea los champiñones entre 5 y 7 minutos, hasta que suelten el agua y empiecen a dorarse.\n6. Devuelve el lomo a la sartén y cocina a fuego medio hasta que esté completamente hecho en el centro. Si las piezas son gruesas, tapa la sartén un par de minutos.\n7. Sirve el lomo acompañado de los champiñones y sus jugos.",
+    "ingredients": [
+      {
+        "name": "Lomo de cerdo",
+        "quantity": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Champiñones",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "name": "Ajo",
+        "quantity": 1,
+        "unit": "clove"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 1,
+        "unit": "tbsp"
+      }
+    ]
+  },
+  {
+    "title": "Pisto rápido con huevo",
+    "description": "Pisto rápido con huevo, una receta individual sencilla y práctica.",
+    "time_minutes": 30,
+    "difficulty": "medium",
+    "calories": 360,
+    "categories": [
+      "Comida"
+    ],
+    "image": "pisto-huevo.jpg",
+    "instructions": "1. Lava el calabacín y el pimiento. Córtalos en dados pequeños y pica la cebolla si está incluida en tu preparación.\n2. Calienta un poco de aceite en una sartén amplia. Añade las verduras y sofríelas a fuego medio durante 8-10 minutos, removiendo para que se cocinen de manera uniforme.\n3. Incorpora el tomate triturado y mezcla. Cocina a fuego medio-bajo unos 10-12 minutos, hasta que las verduras estén tiernas y el tomate haya reducido.\n4. Prueba el pisto y ajusta de sal si es necesario.\n5. Abre un hueco en el centro o reparte el pisto en la sartén y casca el huevo encima.\n6. Tapa y cocina a fuego suave hasta que la clara esté cuajada. Retira del fuego cuando la yema alcance el punto que prefieras y sirve.",
+    "ingredients": [
+      {
+        "name": "Huevo",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Calabacín",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Pimiento rojo",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Tomate triturado",
+        "quantity": 150,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Salmón al horno con limón",
+    "description": "Salmón al horno con limón, una receta individual sencilla y práctica.",
+    "time_minutes": 20,
+    "difficulty": "easy",
+    "calories": 470,
+    "categories": [
+      "Comida"
+    ],
+    "image": "salmon-limon.jpg",
+    "instructions": "1. Precalienta el horno a 190 °C, con calor arriba y abajo.\n2. Seca el salmón con papel de cocina y revisa que no tenga espinas. Colócalo en una fuente pequeña apta para horno.\n3. Añade el aceite, el zumo de limón y el perejil picado. Reparte el aliño por la superficie del pescado.\n4. Hornea entre 12 y 15 minutos, dependiendo del grosor del lomo. Evita alargar la cocción para que no quede seco.\n5. Comprueba que el salmón esté hecho en el centro y se separe en lascas con facilidad.\n6. Deja reposar un minuto y sirve con los jugos de la fuente.",
+    "ingredients": [
+      {
+        "name": "Salmón",
+        "quantity": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Limón",
+        "quantity": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Perejil",
+        "quantity": 2,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Crema de calabacín",
+    "description": "Crema de calabacín, una receta individual sencilla y práctica.",
+    "time_minutes": 30,
+    "difficulty": "medium",
+    "calories": 250,
+    "categories": [
+      "Cena"
+    ],
+    "image": "crema-calabacin.jpg",
+    "instructions": "1. Lava el calabacín y córtalo en rodajas. Pela la patata y córtala en dados; pela también la cebolla y trocéala.\n2. Pon las verduras en una olla y cúbrelas con agua, sin añadir más de la necesaria. Lleva a ebullición.\n3. Baja a fuego medio y cuece entre 15 y 20 minutos, hasta que la patata y el calabacín estén muy tiernos al pincharlos.\n4. Retira parte del agua de cocción y resérvala por si necesitas aligerar la crema.\n5. Añade el aceite y tritura con una batidora hasta obtener una textura fina y homogénea.\n6. Agrega poco a poco el agua reservada hasta conseguir el espesor deseado. Prueba, ajusta de sal y sirve caliente.",
+    "ingredients": [
+      {
+        "name": "Calabacín",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "name": "Patata",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Cebolla",
+        "quantity": 0.25,
+        "unit": "piece"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 1,
+        "unit": "tbsp"
+      }
+    ]
+  },
+  {
+    "title": "Ensalada de garbanzos y atún",
+    "description": "Ensalada de garbanzos y atún, una receta individual sencilla y práctica.",
+    "time_minutes": 15,
+    "difficulty": "easy",
+    "calories": 460,
+    "categories": [
+      "Cena"
+    ],
+    "image": "ensalada-garbanzos-atun.jpg",
+    "instructions": "1. Pon el huevo en un cazo con agua fría. Cuando empiece a hervir, cuécelo unos 9-10 minutos para que quede duro.\n2. Escurre y enjuaga los garbanzos. Déjalos escurrir bien para que la ensalada no quede aguada.\n3. Lava el tomate y córtalo en dados. Escurre el atún y desmenúzalo con un tenedor.\n4. Enfría el huevo bajo el grifo, pélalo y córtalo en cuartos o dados.\n5. Mezcla en un bol los garbanzos, el atún, el tomate y el huevo.\n6. Añade aceite, vinagre y sal. Remueve con cuidado y deja reposar unos minutos para que se integren los sabores.",
+    "ingredients": [
+      {
+        "name": "Garbanzos cocidos",
+        "quantity": 140,
+        "unit": "g"
+      },
+      {
+        "name": "Atún al natural",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Huevo",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Tomate natural",
+        "quantity": 100,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Quesadilla de pollo y queso",
+    "description": "Quesadilla de pollo y queso, una receta individual sencilla y práctica.",
+    "time_minutes": 20,
+    "difficulty": "easy",
+    "calories": 490,
+    "categories": [
+      "Cena"
+    ],
+    "image": "quesadilla-pollo.jpg",
+    "instructions": "1. Corta el pollo en tiras finas y de tamaño parecido para que se cocinen de forma uniforme.\n2. Calienta una sartén con unas gotas de aceite. Cocina el pollo a fuego medio-alto, removiendo, hasta que esté dorado por fuera y completamente hecho por dentro.\n3. Retira el pollo y limpia la sartén si ha quedado algún resto quemado.\n4. Coloca la tortilla de trigo en la sartén a fuego medio-bajo. Reparte el pollo sobre una mitad y añade la mozzarella.\n5. Dobla la tortilla por la mitad y presiona suavemente con una espátula.\n6. Tuesta 2 o 3 minutos por cada lado, hasta que la tortilla esté dorada y el queso se haya fundido. Corta en porciones y sirve caliente.",
+    "ingredients": [
+      {
+        "name": "Pollo",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Tortilla de trigo",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Queso mozzarella",
+        "quantity": 40,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Berenjena rellena de carne",
+    "description": "Berenjena rellena de carne, una receta individual sencilla y práctica.",
+    "time_minutes": 45,
+    "difficulty": "medium",
+    "calories": 430,
+    "categories": [
+      "Cena"
+    ],
+    "image": "berenjena-rellena.jpg",
+    "instructions": "1. Precalienta el horno a 200 °C. Lava la berenjena, córtala por la mitad a lo largo y haz unos cortes superficiales en la pulpa sin atravesar la piel.\n2. Coloca las mitades en una fuente, con la pulpa hacia arriba, y hornéalas unos 20 minutos, hasta que empiecen a ablandarse.\n3. Retira la berenjena del horno y deja que se temple un poco. Extrae parte de la pulpa con una cuchara, dejando un borde para que la piel mantenga la forma. Pica la pulpa extraída.\n4. Saltea la carne picada en una sartén a fuego medio-alto, deshaciendo los grumos con una cuchara, hasta que cambie de color y se dore.\n5. Añade la pulpa de berenjena y el tomate triturado. Cocina entre 5 y 8 minutos, hasta que el tomate reduzca y el relleno quede jugoso, pero no líquido.\n6. Reparte el relleno entre las dos mitades, cubre con el queso rallado y gratina unos minutos, hasta que el queso se funda y se dore ligeramente.",
+    "ingredients": [
+      {
+        "name": "Berenjena",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Carne picada de ternera",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "name": "Tomate triturado",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Queso rallado",
+        "quantity": 25,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Tortilla de espinacas",
+    "description": "Tortilla de espinacas, una receta individual sencilla y práctica.",
+    "time_minutes": 15,
+    "difficulty": "easy",
+    "calories": 300,
+    "categories": [
+      "Cena"
+    ],
+    "image": "tortilla-espinacas.jpg",
+    "instructions": "1. Lava las espinacas y escúrrelas bien. Si las hojas son grandes, trocéalas.\n2. Calienta el aceite en una sartén a fuego medio. Añade las espinacas y saltéalas durante 2 o 3 minutos, hasta que reduzcan y pierdan el exceso de agua.\n3. Casca los huevos en un bol, añade una pizca de sal y bátelos hasta que las claras y las yemas estén mezcladas.\n4. Incorpora las espinacas al huevo batido y remueve para repartirlas.\n5. Vierte la mezcla en la sartén y cocina a fuego medio-bajo hasta que la base esté cuajada y los bordes se despeguen con facilidad.\n6. Da la vuelta con ayuda de un plato y cocina el otro lado 1 o 2 minutos, o hasta alcanzar el punto deseado. Sirve caliente.",
+    "ingredients": [
+      {
+        "name": "Huevo",
+        "quantity": 2,
+        "unit": "unit"
+      },
+      {
+        "name": "Espinacas",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 0.5,
+        "unit": "tbsp"
+      }
+    ]
+  },
+  {
+    "title": "Bacalao con tomate",
+    "description": "Bacalao con tomate, una receta individual sencilla y práctica.",
+    "time_minutes": 25,
+    "difficulty": "easy",
+    "calories": 360,
+    "categories": [
+      "Cena"
+    ],
+    "image": "bacalao-tomate.jpg",
+    "instructions": "1. Si utilizas bacalao en salazón, asegúrate de que esté desalado previamente. Sécalo con papel de cocina y revisa que no tenga espinas.\n2. Pela y pica el ajo. Calienta el aceite en una sartén a fuego medio-bajo y sofríelo unos segundos, sin dejar que se dore demasiado.\n3. Añade el tomate triturado y cocina entre 10 y 12 minutos, removiendo de vez en cuando, hasta que pierda parte del agua y espese.\n4. Coloca el bacalao en la sartén con la salsa. Baja el fuego y cocina suavemente entre 6 y 8 minutos, según el grosor.\n5. Durante la cocción, mueve la sartén suavemente para que la salsa cubra el pescado; evita removerlo con una cuchara para que no se rompa.\n6. Comprueba que el bacalao esté opaco y se separe en lascas. Sirve caliente con la salsa de tomate.",
+    "ingredients": [
+      {
+        "name": "Bacalao",
+        "quantity": 170,
+        "unit": "g"
+      },
+      {
+        "name": "Tomate triturado",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Ajo",
+        "quantity": 1,
+        "unit": "clove"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 1,
+        "unit": "tbsp"
+      }
+    ]
+  },
+  {
+    "title": "Wrap de pavo y verduras",
+    "description": "Wrap de pavo y verduras, una receta individual sencilla y práctica.",
+    "time_minutes": 12,
+    "difficulty": "easy",
+    "calories": 390,
+    "categories": [
+      "Cena"
+    ],
+    "image": "wrap-pavo-verduras.jpg",
+    "instructions": "1. Seca el pavo con papel de cocina y córtalo en tiras finas. Sazona ligeramente si procede.\n2. Calienta una sartén a fuego medio-alto con unas gotas de aceite si dispones de él. Cocina el pavo hasta que esté dorado y completamente hecho por dentro.\n3. Lava y seca la lechuga. Corta el tomate en rodajas finas o dados pequeños.\n4. Calienta la tortilla unos segundos por cada lado en una sartén limpia para que resulte flexible.\n5. Coloca la lechuga en el centro de la tortilla, añade el tomate y reparte encima el pavo.\n6. Pliega los laterales hacia dentro y enrolla con firmeza desde la parte inferior. Corta por la mitad y sirve.",
+    "ingredients": [
+      {
+        "name": "Pavo",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Tortilla de trigo",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Lechuga",
+        "quantity": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Tomate natural",
+        "quantity": 60,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Crema de zanahoria y naranja",
+    "description": "Crema de zanahoria y naranja, una receta individual sencilla y práctica.",
+    "time_minutes": 30,
+    "difficulty": "medium",
+    "calories": 220,
+    "categories": [
+      "Cena"
+    ],
+    "image": "crema-zanahoria-naranja.jpg",
+    "instructions": "1. Pela las zanahorias y córtalas en rodajas. Pela la patata y trocéala; pela y corta también la cebolla.\n2. Pon las verduras en una olla y cúbrelas con agua. Lleva a ebullición y después baja a fuego medio.\n3. Cuécelas entre 18 y 20 minutos, hasta que la zanahoria esté tierna al pincharla con un cuchillo.\n4. Exprime la media naranja y reserva el zumo. Retira parte del agua de cocción y guárdala por si hace falta ajustar la textura.\n5. Añade el zumo de naranja a las verduras y tritura hasta obtener una crema fina.\n6. Aligera con un poco del caldo reservado si queda demasiado espesa. Prueba, ajusta de sal y sirve caliente.",
+    "ingredients": [
+      {
+        "name": "Zanahoria",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Patata",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Naranja",
+        "quantity": 0.5,
+        "unit": "unit"
+      },
+      {
+        "name": "Cebolla",
+        "quantity": 0.25,
+        "unit": "piece"
+      }
+    ]
+  },
+  {
+    "title": "Pizza rápida de tortilla de trigo",
+    "description": "Pizza rápida de tortilla de trigo, una receta individual sencilla y práctica.",
+    "time_minutes": 15,
+    "difficulty": "easy",
+    "calories": 410,
+    "categories": [
+      "Cena"
+    ],
+    "image": "pizza-tortilla.jpg",
+    "instructions": "1. Precalienta el horno a 200 °C, con calor arriba y abajo.\n2. Coloca la tortilla de trigo sobre una bandeja con papel de horno para que la base no se pegue.\n3. Extiende el tomate triturado por la superficie, dejando libre un pequeño borde alrededor.\n4. Limpia los champiñones y córtalos en láminas finas. Reparte los champiñones y la mozzarella sobre el tomate.\n5. Hornea entre 7 y 9 minutos, vigilando el final de la cocción: la tortilla debe quedar crujiente en los bordes y el queso fundido.\n6. Retira del horno, deja reposar un minuto para que la base se asiente y corta en porciones.",
+    "ingredients": [
+      {
+        "name": "Tortilla de trigo",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Tomate triturado",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Queso mozzarella",
+        "quantity": 50,
+        "unit": "g"
+      },
+      {
+        "name": "Champiñones",
+        "quantity": 50,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Brócoli salteado con huevo",
+    "description": "Brócoli salteado con huevo, una receta individual sencilla y práctica.",
+    "time_minutes": 20,
+    "difficulty": "easy",
+    "calories": 290,
+    "categories": [
+      "Cena"
+    ],
+    "image": "brocoli-huevo.jpg",
+    "instructions": "1. Lava el brócoli y sepáralo en ramilletes pequeños de tamaño parecido. Pela y pica el ajo.\n2. Pon agua a hervir en un cazo. Añade el brócoli y cuécelo unos 4 o 5 minutos, hasta que esté ligeramente tierno pero conserve su forma.\n3. Escurre bien el brócoli. Calienta el aceite en una sartén y añade el ajo, removiendo unos segundos para que desprenda su aroma sin quemarse.\n4. Incorpora el brócoli y saltéalo entre 3 y 4 minutos para que se dore ligeramente.\n5. En otra sartén antiadherente, cocina el huevo a la plancha hasta que la clara esté cuajada. Si lo prefieres, puedes hacerlo en la misma sartén después de retirar el brócoli.\n6. Sirve el brócoli caliente con el huevo por encima.",
+    "ingredients": [
+      {
+        "name": "Brócoli",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Huevo",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Ajo",
+        "quantity": 1,
+        "unit": "clove"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 1,
+        "unit": "tbsp"
+      }
+    ]
+  },
+  {
+    "title": "Hummus casero",
+    "description": "Hummus casero, una receta individual sencilla y práctica.",
+    "time_minutes": 10,
+    "difficulty": "easy",
+    "calories": 280,
+    "categories": [
+      "Snack"
+    ],
+    "image": "hummus-casero.jpg",
+    "instructions": "1. Escurre y enjuaga los garbanzos cocidos. Reserva una cucharada del líquido de conservación o utiliza agua fría para ajustar la textura.\n2. Pon los garbanzos en el vaso de la batidora junto con el tahini, el zumo de limón y el ajo.\n3. Tritura durante un minuto y detén la batidora para bajar con una espátula lo que quede adherido a las paredes.\n4. Añade poco a poco una cucharada de agua o del líquido reservado y vuelve a triturar hasta conseguir una crema suave.\n5. Prueba el hummus y ajusta el limón o el ajo si fuera necesario. Si queda demasiado espeso, incorpora un poco más de agua.\n6. Sirve en un cuenco y alisa la superficie con el dorso de una cuchara.",
+    "ingredients": [
+      {
+        "name": "Garbanzos cocidos",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "name": "Tahini",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "name": "Limón",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "name": "Ajo",
+        "quantity": 0.5,
+        "unit": "clove"
+      }
+    ]
+  },
+  {
+    "title": "Tostada de hummus y pepino",
+    "description": "Tostada de hummus y pepino, una receta individual sencilla y práctica.",
+    "time_minutes": 7,
+    "difficulty": "easy",
+    "calories": 250,
+    "categories": [
+      "Snack"
+    ],
+    "image": "tostada-hummus.jpg",
+    "instructions": "1. Lava el pepino y córtalo en láminas finas con un cuchillo o un pelador.\n2. Tuesta la rebanada de pan en la tostadora o en una sartén seca hasta que esté dorada y crujiente.\n3. Deja que el pan repose unos segundos para que no esté demasiado caliente y extiende el hummus de manera uniforme.\n4. Coloca las láminas de pepino sobre el hummus, ligeramente superpuestas.\n5. Sirve inmediatamente para que el pan conserve su textura crujiente.",
+    "ingredients": [
+      {
+        "name": "Pan",
+        "quantity": 1,
+        "unit": "slice"
+      },
+      {
+        "name": "Hummus",
+        "quantity": 45,
+        "unit": "g"
+      },
+      {
+        "name": "Pepino",
+        "quantity": 50,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Manzana asada con canela",
+    "description": "Manzana asada con canela, una receta individual sencilla y práctica.",
+    "time_minutes": 25,
+    "difficulty": "easy",
+    "calories": 150,
+    "categories": [
+      "Snack"
+    ],
+    "image": "manzana-asada.jpg",
+    "instructions": "1. Precalienta el horno a 180 °C, con calor arriba y abajo.\n2. Lava y seca la manzana. Retira el corazón con un descorazonador o un cuchillo pequeño, procurando no atravesar completamente la base.\n3. Coloca la manzana en una fuente pequeña apta para horno. Espolvorea la canela por el hueco y añade la miel.\n4. Vierte una cucharada de agua en el fondo de la fuente para evitar que los jugos se quemen.\n5. Hornea entre 20 y 25 minutos, según el tamaño y la variedad de la manzana, hasta que esté tierna al pincharla.\n6. Deja reposar unos minutos antes de servir, aprovechando el jugo que haya quedado en la fuente.",
+    "ingredients": [
+      {
+        "name": "Manzana",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Canela",
+        "quantity": 1,
+        "unit": "g"
+      },
+      {
+        "name": "Miel",
+        "quantity": 8,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Palomitas caseras",
+    "description": "Palomitas caseras, una receta individual sencilla y práctica.",
+    "time_minutes": 8,
+    "difficulty": "easy",
+    "calories": 160,
+    "categories": [
+      "Snack"
+    ],
+    "image": "palomitas-caseras.jpg",
+    "instructions": "1. Prepara una cazuela con tapa que sea lo bastante amplia para que los granos puedan moverse al explotar.\n2. Calienta el aceite a fuego medio y añade el maíz en una sola capa. Tapa la cazuela.\n3. Cuando empiecen a explotar los primeros granos, mueve la cazuela suavemente de vez en cuando, sujetando bien la tapa.\n4. Mantén el fuego medio y retira la cazuela cuando los estallidos se espacien y pasen unos 2 o 3 segundos entre uno y otro.\n5. Espera unos segundos antes de destapar, alejando la cara para evitar el vapor.\n6. Añade la sal, mezcla y sirve. No dejes la cazuela al fuego cuando ya casi no queden granos por explotar.",
+    "ingredients": [
+      {
+        "name": "Maíz para palomitas",
+        "quantity": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 0.5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "sal",
+        "quantity": 0.5,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Natillas caseras de vainilla",
+    "description": "Natillas caseras de vainilla, una receta individual sencilla y práctica.",
+    "time_minutes": 20,
+    "difficulty": "easy",
+    "calories": 260,
+    "categories": [
+      "Postre"
+    ],
+    "image": "natillas-vainilla.jpg",
+    "instructions": "1. Separa la yema de la clara y coloca la yema en un bol. Añade el azúcar y la maicena.\n2. Mezcla con unas varillas hasta obtener una crema homogénea, sin grumos. Si está demasiado espesa, puedes añadir una pequeña parte de la leche fría de la receta.\n3. Calienta el resto de la leche en un cazo a fuego medio hasta que esté caliente, pero sin dejar que hierva con fuerza.\n4. Vierte la leche caliente poco a poco sobre la mezcla de yema, sin dejar de remover para templarla y evitar que el huevo cuaje de golpe.\n5. Devuelve la mezcla al cazo y cocina a fuego bajo, removiendo continuamente con las varillas y prestando atención al fondo y las esquinas.\n6. Cuando espese y cubra ligeramente el dorso de una cuchara, retira del fuego. Reparte en un cuenco y deja templar.\n7. Refrigera hasta que estén frías y hayan terminado de coger cuerpo.",
+    "ingredients": [
+      {
+        "name": "Leche",
+        "quantity": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "Yema de huevo",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Azúcar",
+        "quantity": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Maicena",
+        "quantity": 8,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Mousse rápida de chocolate",
+    "description": "Mousse rápida de chocolate, una receta individual sencilla y práctica.",
+    "time_minutes": 20,
+    "difficulty": "easy",
+    "calories": 330,
+    "categories": [
+      "Postre"
+    ],
+    "image": "mousse-chocolate.jpg",
+    "instructions": "1. Separa cuidadosamente la clara de la yema. Utiliza un bol limpio y seco para la clara y evita que caiga en él cualquier resto de yema.\n2. Trocea el chocolate y fúndelo al baño maría o en el microondas en intervalos de 15-20 segundos, removiendo entre cada intervalo.\n3. Deja que el chocolate se temple hasta que esté fluido pero no caliente. Si está demasiado caliente, podría cuajar la clara al mezclarlo.\n4. Monta la clara a punto de nieve con unas varillas limpias, hasta que forme picos firmes.\n5. Incorpora una pequeña parte de la clara montada al chocolate y mezcla para aligerarlo. Añade el resto en dos tandas con movimientos envolventes, para conservar el aire.\n6. Reparte la mousse en un recipiente individual y refrigera al menos 2 horas, hasta que tenga una textura firme.\n7. Al llevar huevo poco cocinado, utiliza huevo pasteurizado y mantén la mousse refrigerada. Si no dispones de huevo pasteurizado, es preferible no servir esta preparación a personas vulnerables.",
+    "ingredients": [
+      {
+        "name": "Chocolate negro",
+        "quantity": 45,
+        "unit": "g"
+      },
+      {
+        "name": "Huevo",
+        "quantity": 1,
+        "unit": "unit"
+      }
+    ]
+  },
+  {
+    "title": "Peras al vino tinto",
+    "description": "Peras al vino tinto, una receta individual sencilla y práctica.",
+    "time_minutes": 35,
+    "difficulty": "medium",
+    "calories": 240,
+    "categories": [
+      "Postre"
+    ],
+    "image": "peras-vino.jpg",
+    "instructions": "1. Lava la pera, pélala con cuidado y deja el rabito si lo tiene. Si no se mantiene de pie, corta una lámina muy fina de la base.\n2. Coloca la pera en un cazo pequeño y añade el vino tinto, el azúcar y la canela.\n3. Calienta a fuego medio hasta que el vino empiece a hervir suavemente. Baja el fuego para mantener una cocción tranquila.\n4. Cuece entre 25 y 30 minutos, girando la pera de vez en cuando para que se impregne de manera uniforme. Debe quedar tierna al pincharla, pero sin deshacerse.\n5. Retira la pera con cuidado y deja el líquido en el cazo. Cocina unos minutos más para reducirlo ligeramente y conseguir un almíbar.\n6. Vierte la reducción sobre la pera y deja templar antes de servir. Recuerda que el vino no desaparece necesariamente por completo durante la cocción.",
+    "ingredients": [
+      {
+        "name": "Pera",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Vino tinto",
+        "quantity": 180,
+        "unit": "ml"
+      },
+      {
+        "name": "Azúcar",
+        "quantity": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Canela",
+        "quantity": 1,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Boniato asado con yogur",
+    "description": "Boniato asado con yogur, una receta individual sencilla y práctica.",
+    "time_minutes": 35,
+    "difficulty": "medium",
+    "calories": 280,
+    "categories": [
+      "Cena"
+    ],
+    "image": "boniato-yogur.jpg",
+    "instructions": "1. Precalienta el horno a 200 °C, con calor arriba y abajo.\n2. Lava bien el boniato y sécalo. Pela si lo prefieres y córtalo en gajos o dados de tamaño parecido.\n3. Coloca los trozos en una bandeja pequeña. Añade el aceite y el pimentón dulce y mezcla para que queden bien impregnados.\n4. Extiende el boniato en una sola capa y hornea entre 25 y 30 minutos, dándole la vuelta a mitad de cocción.\n5. Comprueba que esté tierno por dentro y ligeramente dorado por fuera. Si los trozos son grandes, prolonga unos minutos la cocción.\n6. Deja reposar un par de minutos y sirve acompañado del yogur natural.",
+    "ingredients": [
+      {
+        "name": "Boniato",
+        "quantity": 220,
+        "unit": "g"
+      },
+      {
+        "name": "Yogur natural",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Aceite de oliva",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Pimentón dulce",
+        "quantity": 1,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Tarta de queso en vasito",
+    "description": "Tarta de queso en vasito, una receta individual sencilla y práctica.",
+    "time_minutes": 15,
+    "difficulty": "easy",
+    "calories": 390,
+    "categories": [
+      "Postre"
+    ],
+    "image": "tarta-queso-vasito.jpg",
+    "instructions": "1. Tritura las galletas hasta obtener migas finas. Puedes hacerlo con una picadora o metiéndolas en una bolsa y aplastándolas con un rodillo.\n2. Funde la mantequilla y mézclala con las galletas trituradas hasta que todas las migas queden ligeramente humedecidas.\n3. Reparte la mezcla en el fondo de un vaso o recipiente individual y presiónala con el dorso de una cuchara para formar una base compacta.\n4. En otro bol, mezcla el queso crema con el yogur y el azúcar. Remueve con unas varillas o un tenedor hasta conseguir una crema lisa y sin grumos.\n5. Vierte la crema sobre la base de galleta y alisa la superficie con una cuchara.\n6. Tapa el vaso y refrigera al menos 2 horas para que la crema coja consistencia antes de servir.",
+    "ingredients": [
+      {
+        "name": "Galletas tipo digestive",
+        "quantity": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Mantequilla",
+        "quantity": 12,
+        "unit": "g"
+      },
+      {
+        "name": "Queso crema",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Yogur natural",
+        "quantity": 50,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Bizcocho de yogur en taza",
+    "description": "Bizcocho de yogur en taza, una receta individual sencilla y práctica.",
+    "time_minutes": 7,
+    "difficulty": "easy",
+    "calories": 340,
+    "categories": [
+      "Postre"
+    ],
+    "image": "bizcocho-yogur-taza.jpg",
+    "instructions": "1. Elige una taza amplia apta para microondas, dejando espacio libre porque la masa subirá durante la cocción.\n2. Casca el huevo en la taza y bátelo con un tenedor hasta que la clara y la yema estén bien mezcladas.\n3. Añade el yogur y el azúcar. Remueve hasta integrar y conseguir una mezcla uniforme.\n4. Incorpora la harina poco a poco y mezcla hasta que no queden bolsas de harina seca. No batas en exceso.\n5. Coloca la taza en el microondas y cocina a potencia alta entre 90 y 120 segundos. Empieza por 90 segundos, porque la potencia varía según el aparato.\n6. Comprueba que la superficie esté cuajada y que el centro no tenga masa líquida. Si hace falta, cocina en intervalos adicionales de 10 segundos.\n7. Deja reposar un minuto antes de comer, ya que la taza estará caliente.",
+    "ingredients": [
+      {
+        "name": "Huevo",
+        "quantity": 1,
+        "unit": "unit"
+      },
+      {
+        "name": "Yogur natural",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Harina",
+        "quantity": 45,
+        "unit": "g"
+      },
+      {
+        "name": "Azúcar",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "title": "Ensalada de lentejas con verduras",
+    "description": "Ensalada de lentejas con verduras, una receta individual sencilla y práctica.",
+    "time_minutes": 12,
+    "difficulty": "easy",
+    "calories": 390,
+    "categories": [
+      "Comida"
+    ],
+    "image": "ensalada-lentejas.jpg",
+    "instructions": "1. Si utilizas lentejas de bote, escúrrelas y enjuágalas bajo el grifo. Déjalas escurrir bien. Si son lentejas ya cocidas en casa, deja que se enfríen antes de preparar la ensalada.\n2. Lava el tomate y el pepino. Corta ambos en dados pequeños para que se repartan bien entre las lentejas.\n3. Pela la cebolla y pícala muy fina. Si su sabor es demasiado intenso, déjala unos minutos en agua fría y escúrrela.\n4. Pon las lentejas en un bol amplio y añade el tomate, el pepino y la cebolla.\n5. Aliña con el aceite, el vinagre, la sal y la pimienta. Mezcla con cuidado para no aplastar las lentejas.\n6. Deja reposar 5 minutos para que se integren los sabores. Prueba el aliño, rectifica si es necesario y sirve.",
+    "ingredients": [
+      {
+        "name": "Lentejas cocidas",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Tomate natural",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Pepino",
+        "quantity": 50,
+        "unit": "g"
+      },
+      {
+        "name": "Cebolla",
+        "quantity": 0.1,
+        "unit": "piece"
+      }
+    ]
+  }
+]
